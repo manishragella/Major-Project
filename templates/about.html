@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Diabetes Prediction System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Diabetes Prediction System</h1>
+            <p class="subtitle">Using Machine Learning to Assess Diabetes Risk</p>
+            <nav>
+                <a href="/" class="nav-link">Home</a>
+                <a href="/about" class="nav-link active">About</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="about-container">
+                <h2>About This Project</h2>
+
+                <section class="about-section">
+                    <h3>Overview</h3>
+                    <p>This Diabetes Prediction System uses Machine Learning to assess the risk of diabetes based on various health parameters. The model is trained on the Pima Indians Diabetes Dataset, which contains diagnostic measurements related to diabetes.</p>
+                </section>
+
+                <section class="about-section">
+                    <h3>How It Works</h3>
+                    <p>The system uses a Logistic Regression model trained on historical patient data. It analyzes the following parameters:</p>
+                    <ul>
+                        <li><strong>Pregnancies:</strong> Number of times pregnant</li>
+                        <li><strong>Glucose:</strong> Plasma glucose concentration after 2 hours in an oral glucose tolerance test</li>
+                        <li><strong>Blood Pressure:</strong> Diastolic blood pressure (mm Hg)</li>
+                        <li><strong>Skin Thickness:</strong> Triceps skin fold thickness (mm)</li>
+                        <li><strong>Insulin:</strong> 2-Hour serum insulin (μU/mL)</li>
+                        <li><strong>BMI:</strong> Body mass index (weight in kg/(height in m)²)</li>
+                        <li><strong>Diabetes Pedigree Function:</strong> A function that scores likelihood of diabetes based on family history</li>
+                        <li><strong>Age:</strong> Age in years</li>
+                    </ul>
+                </section>
+
+                <section class="about-section">
+                    <h3>Technologies Used</h3>
+                    <ul>
+                        <li><strong>Python:</strong> Programming language</li>
+                        <li><strong>Flask:</strong> Web framework</li>
+                        <li><strong>Scikit-learn:</strong> Machine learning library</li>
+                        <li><strong>Pandas:</strong> Data manipulation library</li>
+                        <li><strong>NumPy:</strong> Numerical computing library</li>
+                    </ul>
+                </section>
+
+                <section class="about-section">
+                    <h3>Disclaimer</h3>
+                    <p class="disclaimer">This tool is designed for educational and informational purposes only. It should not be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider for medical concerns.</p>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <p>Disclaimer: This tool is for educational purposes only and should not be used as a substitute for professional medical advice.</p>
+        </footer>
+    </div>
+</body>
+</html>
