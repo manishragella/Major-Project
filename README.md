@@ -55,6 +55,11 @@ python train_model.py
 python app.py
 ```
 
+For development with debug mode enabled:
+```bash
+FLASK_DEBUG=true python app.py
+```
+
 6. Open your browser and navigate to `http://localhost:5000`
 
 ## Project Structure

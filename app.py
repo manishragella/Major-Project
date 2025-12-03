@@ -77,9 +77,9 @@ def predict():
         probability = model.predict_proba(features_scaled)
 
         if prediction[0] == 1:
-            result = f"Positive - High risk of diabetes (Probability: {probability[0][1]*100:.2f}%)"
+            result = f"Positive - High risk of diabetes (Confidence: {probability[0][1]*100:.2f}%)"
         else:
-            result = f"Negative - Low risk of diabetes (Probability: {probability[0][0]*100:.2f}%)"
+            result = f"Negative - Low risk of diabetes (Confidence: {probability[0][0]*100:.2f}%)"
 
         return render_template("index.html", prediction_text=result)
 
@@ -100,4 +100,8 @@ def about():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    # Note: Set debug=False in production environments
+    # Use environment variable to control debug mode
+    import os
+    debug_mode = os.environ.get("FLASK_DEBUG", "False").lower() == "true"
+    app.run(debug=debug_mode)
